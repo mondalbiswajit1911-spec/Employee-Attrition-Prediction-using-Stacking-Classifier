@@ -11,7 +11,7 @@ End-to-end ML project predicting employee attrition on the IBM HR Analytics data
 - Best single base model by AUC: SVC (0.805).
 
 ## Pipeline (in notebook)
-EDA → drop constant cols (EmployeeCount, Over18, StandardHours) → preprocessing (impute/scale/one-hot) → train/test split (80/20, stratified) → base models → StackingClassifier → evaluation, CV, feature importance.
+EDA → drop constant cols (EmployeeCount, Over18, StandardHours) → preprocessing (impute/scale/one-hot) → train/test split (80/20, stratified) → base models → StackingClassifier → evaluation, CV , feature importance.
 
 ## Run
 Open `Employee_Attrition_Stacking.ipynb` in Jupyter and run all cells.
